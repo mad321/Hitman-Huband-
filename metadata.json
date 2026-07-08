@@ -1,0 +1,6 @@
+{
+  "name": "Hitman Husband",
+  "description": "اصطد الأيام الصحيحة.. اصنع غدك - حاسبة الدورة الشهرية والتبويض الأكثر دقة مع ميزة تشارك الزوجين ونصائح ذكية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
